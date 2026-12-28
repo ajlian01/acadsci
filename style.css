@@ -319,8 +319,7 @@ nav a[aria-current] {
   border-top:1px solid var(--ink);
 }
 .toc li {
-  padding:22px 0;
-  border-bottom:1px solid var(--line);
+  padding:14px 0;
 }
 .toc .s:first-child {
   margin-bottom:4px;
@@ -452,7 +451,7 @@ nav a[aria-current] {
 }
 .sec .big {
   font-weight:200;
-  font-size:clamp(27px,3vw,42px);
+  font-size:clamp(20px,3vw,30px);
   line-height:1.25;
   letter-spacing:-.018em;
 }
@@ -600,27 +599,6 @@ nav a[aria-current] {
   }
 }
 
-/* ===== Submit ===== */
-.roles {
-  columns:2;
-  column-gap:clamp(28px,5vw,80px);
-}
-.roles li {
-  break-inside:avoid;
-  padding:14px 0;
-  border-bottom:1px solid var(--line);
-}
-.roles b {
-  font-weight:400;
-  font-size:21px;
-  display:block;
-}
-@media(max-width:560px) {
-  .roles {
-    columns:1;
-  }
-}
-
 /* ===== Footer ===== */
 footer {
   padding:28px var(--g);
@@ -654,8 +632,7 @@ footer .s {
   margin-top:20px;
   max-width:36em;
 }
-.flask-art {
-  display:block;
-  width:82%;
+.open figure img.flask-art {
+  width:60%;
   margin:auto;
 }
