@@ -1,136 +1,298 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Academy Scientific journal</title>
-<meta name="claude:search" content="Journal-style website for Academy Scientific, the student scientific literary magazine at Bergen County Academies. Visitors read the current issue, browse the archive, see the editorial board and learn how to submit. White and airy, with a translucent AlphaFold protein model that visitors can turn. An academic journal homepage.">
-<link rel="icon" href="img/logo.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500&family=Spectral:ital,wght@0,200;0,300;0,400;1,300&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Academy Scientific journal</title>
+    <meta name="claude:search"
+        content="Journal-style website for Academy Scientific, the student scientific literary magazine at Bergen County Academies. Visitors read the current issue, browse the archive, see the editorial board and learn how to submit. White and airy, with a translucent AlphaFold protein model that visitors can turn. An academic journal homepage.">
+    <link rel="icon" href="logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500&family=Spectral:ital,wght@0,200;0,300;0,400;1,300&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header><div class="in"><a class="brand" href="#home"><img src="img/logo.png" alt="" width="360" height="370">Academy Scientific</a><button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="#home">Home</a><a href="#about">About</a><a href="#current-issue">Current issue</a><a href="#archive">Archive</a><a href="#team">Team</a><a href="#submit">Submit</a></nav></div></header>
-<main id="main">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+        <div class="in"><a class="brand" href="#home"><img src="logo.png" alt="" width="360" height="370">Academy
+                Scientific</a><button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+            <nav id="nav" aria-label="Main"><a href="#home">Home</a><a href="#about">About</a><a
+                    href="#current-issue">Current issue</a><a href="#archive">Archive</a><a href="#team">Team</a><a
+                    href="#submit">Submit</a></nav>
+        </div>
+    </header>
+    <main id="main">
 
-<section id="home">
-<div class="hero"><img class="still" src="img/p53.jpg" alt="" hidden><canvas id="film" tabindex="0" role="img" aria-label="Interactive model of the human p53 protein as predicted by AlphaFold. Drag, or use the arrow keys, to turn it."></canvas>
-<div class="in"><div><h1 tabindex="-1">Academy Scientific</h1><p class="lead">The scientific literary magazine of Bergen County Academies, publishing student journalism, research, and art across the sciences.</p></div>
-<div class="s"><p>Protein model: <a href="https://alphafold.ebi.ac.uk/entry/P04637">human p53, AlphaFold DB</a>, by Google DeepMind and EMBL-EBI, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p></div></div></div>
+        <section id="home">
+            <div class="hero"><img class="still" src="p53.jpg" alt="" hidden><canvas id="film" tabindex="0" role="img"
+                    aria-label="Interactive model of the human p53 protein as predicted by AlphaFold. Drag, or use the arrow keys, to turn it."></canvas>
+                <div class="in">
+                    <div>
+                        <h1 tabindex="-1">Academy Scientific</h1>
+                        <p class="lead">The scientific literary magazine of Bergen County Academies, publishing student
+                            journalism, research, and art across the sciences.</p>
+                    </div>
+                    <div class="s">
+                        <p>Protein model: <a href="https://alphafold.ebi.ac.uk/entry/P04637">human p53, AlphaFold
+                                DB</a>, by Google DeepMind and EMBL-EBI, <a
+                                href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+                    </div>
+                </div>
+            </div>
 
-<div class="band"><div class="in feat"><a href="#current-issue" aria-label="Open the current issue"><img class="cover" src="img/page-cover.jpg" alt="Winter 2027 cover, By What Means?: painted neurons glowing against black" width="1100" height="1423"></a>
-<div><p class="s">Current issue, Winter 2027</p><h2>By What Means?</h2><p class="tagline">Every discovery begins with a way of seeing.</p>
-<ul class="toc" data-toc="3"></ul>
-<div class="acts"><a class="btn on" data-pdf>Read the PDF</a><a class="btn" href="#current-issue">Full contents</a></div></div></div></div>
-<div class="band plate"><div class="in"><figure><img src="img/art-contemplation.jpg" alt="Colored pencil drawing of a young woman raising a hand whose bones and vessels show through, with blood cells drifting past" width="685" height="1154"><figcaption>Isabella Oh, <i>Contemplation</i>, 2025</figcaption></figure>
-<div><blockquote>“We hope to spark curiosity, highlight new discoveries, and encourage readers to look beyond what they already know.”</blockquote><p class="s">Nisha Evangelista and Isabella Oh, co-editors-in-chief, in the opening letter</p></div></div></div>
-<div class="band call"><div class="in"><div><h3>For contributors</h3><p>Any STEM topic, from agriscience to physics, and any role, from editing to illustration.</p><p><a href="#submit">How to submit</a></p></div><div><h3>For readers</h3><p>Every edition is free to read and download as a PDF.</p><p><a href="#archive">Browse the archive</a></p></div><div><h3>Meetings</h3><p>Wednesday mornings in Upper Caf, every week. New members are welcome.</p><p><a href="#team">Meet the editorial board</a></p></div></div></div>
-</section>
+            <div class="band">
+                <div class="in feat"><a href="#current-issue" aria-label="Open the current issue"><img class="cover"
+                            src="page-cover.jpg"
+                            alt="Winter 2027 cover, By What Means?: painted neurons glowing against black" width="1100"
+                            height="1423"></a>
+                    <div>
+                        <p class="s">Current issue, Winter 2027</p>
+                        <h2>By What Means?</h2>
+                        <p class="tagline">Every discovery begins with a way of seeing.</p>
+                        <ul class="toc" data-toc="3"></ul>
+                        <div class="acts"><a class="btn on" data-pdf>Read the PDF</a><a class="btn"
+                                href="#current-issue">Full contents</a></div>
+                    </div>
+                </div>
+            </div>
+            <div class="band plate">
+                <div class="in">
+                    <figure><img src="art-contemplation.jpg"
+                            alt="Colored pencil drawing of a young woman raising a hand whose bones and vessels show through, with blood cells drifting past"
+                            width="685" height="1154">
+                        <figcaption>Isabella Oh, <i>Contemplation</i>, 2025</figcaption>
+                    </figure>
+                    <div>
+                        <blockquote>“We hope to spark curiosity, highlight new discoveries, and encourage readers to
+                            look beyond what they already know.”</blockquote>
+                        <p class="s">Nisha Evangelista and Isabella Oh, co-editors-in-chief, in the opening letter</p>
+                    </div>
+                </div>
+            </div>
+            <div class="band call">
+                <div class="in">
+                    <div>
+                        <h3>For contributors</h3>
+                        <p>Any STEM topic, from agriscience to physics, and any role, from editing to illustration.</p>
+                        <p><a href="#submit">How to submit</a></p>
+                    </div>
+                    <div>
+                        <h3>For readers</h3>
+                        <p>Every edition is free to read and download as a PDF.</p>
+                        <p><a href="#archive">Browse the archive</a></p>
+                    </div>
+                    <div>
+                        <h3>Meetings</h3>
+                        <p>Wednesday mornings in Upper Caf, every week. New members are welcome.</p>
+                        <p><a href="#team">Meet the editorial board</a></p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-<section id="about">
-<div class="band open"><div class="in"><div><h1 tabindex="-1">About</h1><p>Academy Scientific is Bergen County Academies’ premier scientific literary magazine, culminating STEM, journalism, graphic design, and research.</p><div class="story"><p>Through engaging and accessible content, we aim to spark curiosity, highlight student perspectives, and make science meaningful and easy to understand for our entire school community.</p><p>For 15 years, Academy Scientific has helped shape the scientific culture of Bergen County Academies.</p><p>The student editorial board thanks the teachers, faculty and administration of Bergen County Academies, and our faculty advisor, Dr. Sabio. Of course, we thank all contributors, artists, and writers who submit to each edition of Academy Scientific.</p></div></div><figure><div class="sheet" id="sheet"><img class="veil" src="img/about.jpg" alt="" width="1000" height="1000"><canvas id="fold" width="1000" height="1000" aria-hidden="true"></canvas></div></figure></div></div>
-</section>
+        <section id="about">
+            <div class="band open">
+                <div class="in">
+                    <div>
+                        <h1 tabindex="-1">About</h1>
+                        <p>Academy Scientific is Bergen County Academies’ premier scientific literary magazine,
+                            culminating STEM, journalism, graphic design, and research.</p>
+                        <div class="story">
+                            <p>Through engaging and accessible content, we aim to spark curiosity, highlight student
+                                perspectives, and make science meaningful and easy to understand for our entire school
+                                community.</p>
+                            <p>For 15 years, Academy Scientific has helped shape the scientific culture of Bergen County
+                                Academies.</p>
+                            <p>The student editorial board thanks the teachers, faculty and administration of Bergen
+                                County Academies, and our faculty advisor, Dr. Sabio. Of course, we thank all
+                                contributors, artists, and writers who submit to each edition of Academy Scientific.</p>
+                        </div>
+                    </div>
+                    <figure>
+                        <div class="sheet" id="sheet"><img class="veil" src="about.jpg" alt="" width="1000"
+                                height="1000"><canvas id="fold" width="1000" height="1000" aria-hidden="true"></canvas>
+                        </div>
+                    </figure>
+                </div>
+            </div>
+        </section>
 
-<section id="current-issue">
-<div class="band"><div class="in feat"><img class="cover" src="img/page-cover.jpg" alt="Winter 2027 cover" width="1100" height="1423"><div><p class="s">Winter 2027</p><h1 tabindex="-1">By What Means?</h1><p class="tagline-lg">Every discovery begins with a way of seeing.</p><div class="acts"><a class="btn on" data-pdf>Read the PDF</a></div>
-</div></div></div>
-<div class="flush band"><div class="in"><ul class="works" id="works" aria-label="Contents"></ul></div></div>
-</section>
+        <section id="current-issue">
+            <div class="band">
+                <div class="in feat"><img class="cover" src="page-cover.jpg" alt="Winter 2027 cover" width="1100"
+                        height="1423">
+                    <div>
+                        <p class="s">Winter 2027</p>
+                        <h1 tabindex="-1">By What Means?</h1>
+                        <p class="tagline-lg">Every discovery begins with a way of seeing.</p>
+                        <div class="acts"><a class="btn on" data-pdf>Read the PDF</a></div>
+                    </div>
+                </div>
+            </div>
+            <div class="flush band">
+                <div class="in">
+                    <ul class="works" id="works" aria-label="Contents"></ul>
+                </div>
+            </div>
+        </section>
 
-<section id="archive">
-<div class="band"><div class="in"><h1 tabindex="-1">Archive</h1><p class="intro">Every edition, free to read as a PDF. Past titles, dates, covers and links are placeholders for now.</p><ul class="shelf" id="shelf"></ul></div></div>
-</section>
+        <section id="archive">
+            <div class="band">
+                <div class="in">
+                    <h1 tabindex="-1">Archive</h1>
+                    <p class="intro">Every edition, free to read as a PDF. Past titles, dates, covers and links are
+                        placeholders for now.</p>
+                    <ul class="shelf" id="shelf"></ul>
+                </div>
+            </div>
+        </section>
 
-<section id="team">
-<div class="band"><div class="in"><h1 tabindex="-1">Editorial board</h1><div class="board" id="board"></div></div></div>
-</section>
+        <section id="team">
+            <div class="band">
+                <div class="in">
+                    <h1 tabindex="-1">Editorial board</h1>
+                    <div class="board" id="board"></div>
+                </div>
+            </div>
+        </section>
 
-<section id="submit">
-<div class="band open"><div class="in"><div><h1 tabindex="-1">For contributors</h1><p>Write about any STEM topic that inspires you, from agriscience to physics. Not a writer? Anyone can contribute through many different roles.</p><div class="acts"><a class="btn on" id="form">Open the submission form</a></div></div><figure><svg class="flask-art" viewBox="40 20 320 350" role="img" aria-label="Line drawing of a pencil standing in a laboratory flask" fill="none" stroke="var(--deep)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(8 200 196)"><path fill="var(--bg)" d="M190 58q0-6 6-6h8q6 0 6 6v238l-10 34-10-34z"/><path d="M190 70h20M190 78h20M197 78v218M203 78v218M190 296h20"/><path fill="var(--deep)" d="M197 320h6l-3 10z"/></g><path fill="#cfe5e0" fill-opacity=".65" stroke="none" d="M134.800 260H265.200L308 330q10 20-12 20H104q-22 0-12-20z"/><path d="M134.800 260H265.200M166 112h68M174 112v84L92 330q-10 20 12 20h192q22 0 12-20L226 196v-84"/></svg></figure></div></div>
-<div class="flush band"><div class="in">
-<div class="cols sec"><h2>Scope</h2><p class="big">We welcome scientific journalism, student research, interviews, illustration, photography and design.</p></div>
-<div class="cols sec"><h2>Roles</h2><ul class="roles" id="roles"></ul></div>
-<div class="cols sec"><h2>Contact</h2><div><p>Come to a weekly meeting, Wednesday mornings in Upper Caf, or message <a href="https://www.instagram.com/academyscientific">@academyscientific</a> on Instagram.</p></div></div>
-</div></div>
-</section>
-</main>
-<footer><div class="in"><p class="s">© 2027 Academy Scientific</p></div></footer>
+        <section id="submit">
+            <div class="band open">
+                <div class="in">
+                    <div>
+                        <h1 tabindex="-1">For contributors</h1>
+                        <p>Write about any STEM topic that inspires you, from agriscience to physics. Not a writer?
+                            Anyone can contribute through many different roles.</p>
+                        <div class="acts"><a class="btn on" id="form">Open the submission form</a></div>
+                    </div>
+                    <figure><svg class="flask-art" viewBox="40 20 320 350" role="img"
+                            aria-label="Line drawing of a pencil standing in a laboratory flask" fill="none"
+                            stroke="var(--deep)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                            <g transform="rotate(8 200 196)">
+                                <path fill="var(--bg)" d="M190 58q0-6 6-6h8q6 0 6 6v238l-10 34-10-34z" />
+                                <path d="M190 70h20M190 78h20M197 78v218M203 78v218M190 296h20" />
+                                <path fill="var(--deep)" d="M197 320h6l-3 10z" />
+                            </g>
+                            <path fill="#cfe5e0" fill-opacity=".65" stroke="none"
+                                d="M134.800 260H265.200L308 330q10 20-12 20H104q-22 0-12-20z" />
+                            <path
+                                d="M134.800 260H265.200M166 112h68M174 112v84L92 330q-10 20 12 20h192q22 0 12-20L226 196v-84" />
+                        </svg></figure>
+                </div>
+            </div>
+            <div class="flush band">
+                <div class="in">
+                    <div class="cols sec">
+                        <h2>Scope</h2>
+                        <p class="big">We welcome scientific journalism, student research, interviews, illustration,
+                            photography and design.</p>
+                    </div>
+                    <div class="cols sec">
+                        <h2>Roles</h2>
+                        <ul class="roles" id="roles"></ul>
+                    </div>
+                    <div class="cols sec">
+                        <h2>Contact</h2>
+                        <div>
+                            <p>Come to a weekly meeting, Wednesday mornings in Upper Caf, or message <a
+                                    href="https://www.instagram.com/academyscientific">@academyscientific</a> on
+                                Instagram.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="in">
+            <p class="s">© 2027 Academy Scientific</p>
+        </div>
+    </footer>
 
-<script src="p53.js"></script><script src="fold.js"></script>
-<script>
-{
-/* ===== EDIT HERE: swap placeholder links, covers, titles and articles ===== */
-const FORM='https://example.com/academy-scientific-submission-form';
-const ISSUES=[ // the first issue is the current one
- {title:'By What Means?',date:'Winter 2027',pdf:'https://example.com/winter-2027.pdf',cover:'img/page-cover.jpg'},
- ...[1,2,3,4,5].map(i=>({title:'Past issue title',date:'Season and year',pdf:`https://example.com/past-issue-${i}.pdf`,cover:`img/v${i}.jpg`,plain:true}))];
-const ARTICLES=[ // section, title, author (blank shows "Author name"), summary (not shown on the page)
- ['1','Can Bananas Make You a Trillionaire? The Antimatter Anomaly','Isabella Oh','Bananas are rich in potassium, and so they emit a positron about every 75 minutes. An introduction to antimatter, its cost and where it is made.'],
- ['2','Born Counting: The Neuroscience of the Mathematical Brain','Lila Shin',''],
- ['3','Marie Maynard Daly','Eliana Matera',''],
- ['Behind the Scenes','Advancements in biochemistry, chemistry, and cytogenetics','','Includes a profile of biochemist Marie Maynard Daly, her cardiovascular research and her work to open science to others.'],
- ['Editorial','Notes from the Co-Editors-in-Chief','Nisha Evangelista and Isabella Oh','']];
-const ROLES=[['Writing','Articles on any STEM topic'],['Editing','Drafts, structure and accuracy'],['Interviewing','Conversations with researchers and teachers'],['Design','Page layout and typography'],['Illustration','Figures, covers and artwork'],['Photography','Labs, people and experiments'],['Social media','Sharing each issue with the school']];
-const TEAM=[
- ['nisha','Nisha Evangelista','Co-Editor-in-Chief','We’re excited to bring together students with diverse STEM interests, make scientific knowledge more accessible, and grow Academy Scientific’s presence throughout BCA!'],
- ['isabella','Isabella Oh','Co-Editor-in-Chief','We’re excited to bring together students with diverse STEM interests, make scientific knowledge more accessible, and grow Academy Scientific’s presence throughout BCA!'],
- ['lia','Lia Almagor','Managing Editor','Hi! My name is Lia, and I’m a junior in AVPA-M. I joined Academy Scientific because I believe journalism is a valuable tool for sharing ideas and fostering communication within student communities. Being able to share STEM-related content through journalism excites me because it allows me to combine my interests in science and writing while making scientific topics more accessible to others.'],
- ['angela','Angela Liang','Managing Editor','I’m a junior in AAST, interested in environmental science and remediation. Academy Scientific is a great resource to students who want to learn how to dissect research papers or keep up with recent scientific news! I’m excited to contribute to a platform that makes scientific knowledge more approachable!'],
- ['leann','LeAnn Choe','Research Director','Hi! My name is LeAnn and I will be the research editor for this year! I joined Academy Scientific as I love anything STEM and journalism. I’m so excited to work with everybody this year and see what we can come up with!'],
- ['cynthia','Cynthia Li','Research Director','Hi everyone! My name is Cynthia Li, and I’m a sophomore in AAST. As someone who has been interested in STEM from a young age, I’ve always loved learning about the latest science research, and as a Research Director, I hope to ensure that anything we publish is accurate and credible. I’m very excited to work with Academy Scientific this year and hope to share my STEM passions with everyone!'],
- ['scarlett','Scarlett Oh','Artistic Director','I joined Academy Scientific because I believe in the power of making scientific knowledge accessible, digestible, and relevant to audiences beyond the scientific community! I am passionate about bridging the gap between complex scientific research and everyday understanding.'],
- ['noah','Noah Ahn','Media Director','Hi! My name is Noah Ahn, and I’m a freshman in visual. I enjoy drawing and spending time with others. I joined Academy Scientific to expand my knowledge of STEM, explore the connections between science and mental health, and learn how scientific research is communicated through articles and publications.'],
- ['seiji','Seiji Iigaya','Website Director','I joined Academy Scientific because I wanted to contribute to BCA’s collaborative scientific community and engage with students who share an interest in STEM. I particularly enjoy independently exploring topics in physics and expanding my understanding of scientific concepts beyond the classroom.']];
-/* ===== end of editable content ===== */
+    <script src="p53.js"></script>
+    <script src="fold.js"></script>
+    <script>
+        {
+            /* ===== EDIT HERE: swap placeholder links, covers, titles and articles ===== */
+            const FORM = 'https://example.com/academy-scientific-submission-form';
+            const ISSUES = [ // the first issue is the current one
+                { title: 'By What Means?', date: 'Winter 2027', pdf: 'https://example.com/winter-2027.pdf', cover: 'page-cover.jpg' },
+                ...[1, 2, 3, 4, 5].map(i => ({ title: 'Past issue title', date: 'Season and year', pdf: `https://example.com/past-issue-${i}.pdf`, cover: `v${i}.jpg`, plain: true }))];
+            const ARTICLES = [ // section, title, author (blank shows "Author name"), summary (not shown on the page)
+                ['1', 'Can Bananas Make You a Trillionaire? The Antimatter Anomaly', 'Isabella Oh', 'Bananas are rich in potassium, and so they emit a positron about every 75 minutes. An introduction to antimatter, its cost and where it is made.'],
+                ['2', 'Born Counting: The Neuroscience of the Mathematical Brain', 'Lila Shin', ''],
+                ['3', 'Marie Maynard Daly', 'Eliana Matera', ''],
+                ['Behind the Scenes', 'Advancements in biochemistry, chemistry, and cytogenetics', '', 'Includes a profile of biochemist Marie Maynard Daly, her cardiovascular research and her work to open science to others.'],
+                ['Editorial', 'Notes from the Co-Editors-in-Chief', 'Nisha Evangelista and Isabella Oh', '']];
+            const ROLES = [['Writing', 'Articles on any STEM topic'], ['Editing', 'Drafts, structure and accuracy'], ['Interviewing', 'Conversations with researchers and teachers'], ['Design', 'Page layout and typography'], ['Illustration', 'Figures, covers and artwork'], ['Photography', 'Labs, people and experiments'], ['Social media', 'Sharing each issue with the school']];
+            const TEAM = [
+                ['nisha', 'Nisha Evangelista', 'Co-Editor-in-Chief', 'We’re excited to bring together students with diverse STEM interests, make scientific knowledge more accessible, and grow Academy Scientific’s presence throughout BCA!'],
+                ['isabella', 'Isabella Oh', 'Co-Editor-in-Chief', 'We’re excited to bring together students with diverse STEM interests, make scientific knowledge more accessible, and grow Academy Scientific’s presence throughout BCA!'],
+                ['lia', 'Lia Almagor', 'Managing Editor', 'Hi! My name is Lia, and I’m a junior in AVPA-M. I joined Academy Scientific because I believe journalism is a valuable tool for sharing ideas and fostering communication within student communities. Being able to share STEM-related content through journalism excites me because it allows me to combine my interests in science and writing while making scientific topics more accessible to others.'],
+                ['angela', 'Angela Liang', 'Managing Editor', 'I’m a junior in AAST, interested in environmental science and remediation. Academy Scientific is a great resource to students who want to learn how to dissect research papers or keep up with recent scientific news! I’m excited to contribute to a platform that makes scientific knowledge more approachable!'],
+                ['leann', 'LeAnn Choe', 'Research Director', 'Hi! My name is LeAnn and I will be the research editor for this year! I joined Academy Scientific as I love anything STEM and journalism. I’m so excited to work with everybody this year and see what we can come up with!'],
+                ['cynthia', 'Cynthia Li', 'Research Director', 'Hi everyone! My name is Cynthia Li, and I’m a sophomore in AAST. As someone who has been interested in STEM from a young age, I’ve always loved learning about the latest science research, and as a Research Director, I hope to ensure that anything we publish is accurate and credible. I’m very excited to work with Academy Scientific this year and hope to share my STEM passions with everyone!'],
+                ['scarlett', 'Scarlett Oh', 'Artistic Director', 'I joined Academy Scientific because I believe in the power of making scientific knowledge accessible, digestible, and relevant to audiences beyond the scientific community! I am passionate about bridging the gap between complex scientific research and everyday understanding.'],
+                ['noah', 'Noah Ahn', 'Media Director', 'Hi! My name is Noah Ahn, and I’m a freshman in visual. I enjoy drawing and spending time with others. I joined Academy Scientific to expand my knowledge of STEM, explore the connections between science and mental health, and learn how scientific research is communicated through articles and publications.'],
+                ['seiji', 'Seiji Iigaya', 'Website Director', 'I joined Academy Scientific because I wanted to contribute to BCA’s collaborative scientific community and engage with students who share an interest in STEM. I particularly enjoy independently exploring topics in physics and expanding my understanding of scientific concepts beyond the classroom.']];
+            /* ===== end of editable content ===== */
 
-const $=i=>document.getElementById(i),all=q=>[...document.querySelectorAll(q)];
-document.documentElement.classList.add('js');
-$('form').href=FORM;all('[data-pdf]').forEach(a=>a.href=ISSUES[0].pdf);
-all('[data-toc]').forEach(u=>{u.innerHTML=ARTICLES.slice(0,u.dataset.toc).map(a=>`<li><p class="s">${a[0]}</p><h3>${a[1]}</h3>${a[2]?`<p class="s">${a[2]}</p>`:''}</li>`).join('')});
-$('works').innerHTML=ARTICLES.map(a=>`<li><span${a[2]?'':' class="tba"'}>${a[2]||'Author name'}</span><i aria-hidden="true"></i><h2>${a[1]}</h2></li>`).join('');
-$('shelf').innerHTML=ISSUES.map(i=>`<li><a href="${i.pdf}"><div class="jac"><img src="${i.cover}" alt="${i.plain?'Placeholder':i.title} cover">${i.plain?'<b>Academy Scientific</b>':''}</div><h3>${i.title}</h3><p class="s">${i.date}</p><u>Read the PDF</u></a></li>`).join('');
-$('board').innerHTML=TEAM.map(t=>`<article class="mem"><div class="pic">${t[0].split(' ').map((f,i)=>`<img src="img/team-${f}.jpg" alt="${t[1].split(' and ')[i]}" width="600" height="560">`).join('')}</div><div><h2>${t[1]}</h2><p class="s">${t[2]}</p></div><div class="bio"><p>${t[3]}</p></div></article>`).join('');
-$('roles').innerHTML=ROLES.map(r=>`<li><b>${r[0]}</b><span class="s">${r[1]}</span></li>`).join('');
+            const $ = i => document.getElementById(i), all = q => [...document.querySelectorAll(q)];
+            document.documentElement.classList.add('js');
+            $('form').href = FORM; all('[data-pdf]').forEach(a => a.href = ISSUES[0].pdf);
+            all('[data-toc]').forEach(u => { u.innerHTML = ARTICLES.slice(0, u.dataset.toc).map(a => `<li><p class="s">${a[0]}</p><h3>${a[1]}</h3>${a[2] ? `<p class="s">${a[2]}</p>` : ''}</li>`).join('') });
+            $('works').innerHTML = ARTICLES.map(a => `<li><span${a[2] ? '' : ' class="tba"'}>${a[2] || 'Author name'}</span><i aria-hidden="true"></i><h2>${a[1]}</h2></li>`).join('');
+            $('shelf').innerHTML = ISSUES.map(i => `<li><a href="${i.pdf}"><div class="jac"><img src="${i.cover}" alt="${i.plain ? 'Placeholder' : i.title} cover">${i.plain ? '<b>Academy Scientific</b>' : ''}</div><h3>${i.title}</h3><p class="s">${i.date}</p><u>Read the PDF</u></a></li>`).join('');
+            $('board').innerHTML = TEAM.map(t => `<article class="mem"><div class="pic">${t[0].split(' ').map((f, i) => `<img src="team-${f}.jpg" alt="${t[1].split(' and ')[i]}" width="600" height="560">`).join('')}</div><div><h2>${t[1]}</h2><p class="s">${t[2]}</p></div><div class="bio"><p>${t[3]}</p></div></article>`).join('');
+            $('roles').innerHTML = ROLES.map(r => `<li><b>${r[0]}</b><span class="s">${r[1]}</span></li>`).join('');
 
-// live AlphaFold model (fold.js draws the structure in p53.js); without WebGL a still picture takes its place
-let film=null;const noFilm=()=>{$('film').hidden=true;document.querySelector('.hero .still').hidden=false};
-try{film=Fold($('film'),{span:88,fold:true,ink:.8,turn:.35,fit:1.05,x:w=>w>820?.36:.05,y:w=>w>820?.16:.4})}catch(e){console.error(e)}
-$('film').addEventListener('foldlost',noFilm);
-if(!film)noFilm();
+            // live AlphaFold model (fold.js draws the structure in p53.js); without WebGL a still picture takes its place
+            let film = null; const noFilm = () => { $('film').hidden = true; document.querySelector('.hero .still').hidden = false };
+            try { film = Fold($('film'), { span: 88, fold: true, ink: .8, turn: .35, fit: 1.05, x: w => w > 820 ? .36 : .05, y: w => w > 820 ? .16 : .4 }) } catch (e) { console.error(e) }
+            $('film').addEventListener('foldlost', noFilm);
+            if (!film) noFilm();
 
-// About veil: a flat sheet of points folded four times by the de Jong map, redrawn as its constants drift
-(()=>{const c=$('fold'),gl=c.getContext('webgl',{alpha:false,antialias:false,preserveDrawingBuffer:true});if(!gl)return;
- const sh=(type,src)=>{const s=gl.createShader(type);gl.shaderSource(s,src);gl.compileShader(s);return s},pr=gl.createProgram();
- gl.attachShader(pr,sh(gl.VERTEX_SHADER,`precision highp float;attribute vec2 p;uniform float t;uniform vec2 m;varying vec3 tint;
+            // About veil: a flat sheet of points folded four times by the de Jong map, redrawn as its constants drift
+            (() => {
+                const c = $('fold'), gl = c.getContext('webgl', { alpha: false, antialias: false, preserveDrawingBuffer: true }); if (!gl) return;
+                const sh = (type, src) => { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); return s }, pr = gl.createProgram();
+                gl.attachShader(pr, sh(gl.VERTEX_SHADER, `precision highp float;attribute vec2 p;uniform float t;uniform vec2 m;varying vec3 tint;
 void main(){vec2 q=(p-.5)*2.4;float a=1.4+.22*sin(t*.23)+m.x*.16,b=-1.9+.2*sin(t*.17+1.),c=1.8+.22*cos(t*.19)+m.y*.16,d=-1.7+.2*sin(t*.13+2.);
 for(int i=0;i<4;i++)q=vec2(sin(a*q.y)-cos(b*q.x),sin(c*q.x)-cos(d*q.y));
 tint=mix(vec3(.955,.985,.982),vec3(.986,.96,.969),smoothstep(.4,.95,p.x*.6+p.y*.4));gl_Position=vec4(q/2.1,0.,1.);gl_PointSize=2.;}`));
- gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,'precision mediump float;varying vec3 tint;void main(){gl_FragColor=vec4(tint,1.);}'));
- gl.linkProgram(pr);if(!gl.getProgramParameter(pr,gl.LINK_STATUS))return;gl.useProgram(pr);
- const N=480000,pts=new Float32Array(N*2);for(let i=0;i<N;i++){pts[i*2]=i*.7548776662466927%1;pts[i*2+1]=i*.5698402909980532%1}
- gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,pts,gl.STATIC_DRAW);
- const loc=gl.getAttribLocation(pr,'p'),ut=gl.getUniformLocation(pr,'t'),um=gl.getUniformLocation(pr,'m');gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,2,gl.FLOAT,false,0,0);
- gl.enable(gl.BLEND);gl.blendFunc(gl.ZERO,gl.SRC_COLOR);gl.clearColor(.996,.996,.996,1);
- let on=!matchMedia('(prefers-reduced-motion:reduce)').matches,seen=false,raf=0,last=0,t=0,mx=0,my=0,x=0,y=0;
- const tick=now=>{raf=requestAnimationFrame(tick);const dt=now-last;if(dt<30)return;last=now;t+=Math.min(dt,60)/1000;x+=(mx-x)*.05;y+=(my-y)*.05;
-  gl.uniform1f(ut,t);gl.uniform2f(um,x,y);gl.clear(gl.COLOR_BUFFER_BIT);gl.drawArrays(gl.POINTS,0,N);$('sheet').classList.add('live')};
- const sync=()=>{cancelAnimationFrame(raf);if(on&&seen)raf=requestAnimationFrame(tick);};
- new IntersectionObserver(e=>{seen=e[e.length-1].isIntersecting;sync()}).observe(c);
- 
- c.closest('.open').onpointermove=e=>{const r=c.getBoundingClientRect();mx=Math.max(-1,Math.min(1,(e.clientX-r.left)/r.width*2-1));my=Math.max(-1,Math.min(1,(e.clientY-r.top)/r.height*2-1))};
- c.addEventListener('webglcontextlost',()=>{on=false;sync();$('sheet').classList.remove('live')})})();
+                gl.attachShader(pr, sh(gl.FRAGMENT_SHADER, 'precision mediump float;varying vec3 tint;void main(){gl_FragColor=vec4(tint,1.);}'));
+                gl.linkProgram(pr); if (!gl.getProgramParameter(pr, gl.LINK_STATUS)) return; gl.useProgram(pr);
+                const N = 480000, pts = new Float32Array(N * 2); for (let i = 0; i < N; i++) { pts[i * 2] = i * .7548776662466927 % 1; pts[i * 2 + 1] = i * .5698402909980532 % 1 }
+                gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ARRAY_BUFFER, pts, gl.STATIC_DRAW);
+                const loc = gl.getAttribLocation(pr, 'p'), ut = gl.getUniformLocation(pr, 't'), um = gl.getUniformLocation(pr, 'm'); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+                gl.enable(gl.BLEND); gl.blendFunc(gl.ZERO, gl.SRC_COLOR); gl.clearColor(.996, .996, .996, 1);
+                let on = !matchMedia('(prefers-reduced-motion:reduce)').matches, seen = false, raf = 0, last = 0, t = 0, mx = 0, my = 0, x = 0, y = 0;
+                const tick = now => {
+                    raf = requestAnimationFrame(tick); const dt = now - last; if (dt < 30) return; last = now; t += Math.min(dt, 60) / 1000; x += (mx - x) * .05; y += (my - y) * .05;
+                    gl.uniform1f(ut, t); gl.uniform2f(um, x, y); gl.clear(gl.COLOR_BUFFER_BIT); gl.drawArrays(gl.POINTS, 0, N); $('sheet').classList.add('live')
+                };
+                const sync = () => { cancelAnimationFrame(raf); if (on && seen) raf = requestAnimationFrame(tick); };
+                new IntersectionObserver(e => { seen = e[e.length - 1].isIntersecting; sync() }).observe(c);
 
-const views=all('main>section');
-const show=first=>{const id=location.hash.slice(1);if(id==='main')return $('main').querySelector('.on h1').focus();
- const v=views.find(x=>x.id===id)||views[0];views.forEach(x=>x.classList.toggle('on',x===v));
- all('#nav a').forEach(a=>a.hash==='#'+v.id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
- $('nav').classList.remove('open');$('menu').setAttribute('aria-expanded',false);scrollTo(0,0);if(first!==true)v.querySelector('h1').focus({preventScroll:true})};
-addEventListener('hashchange',show);show(true);
-$('menu').onclick=()=>$('menu').setAttribute('aria-expanded',$('nav').classList.toggle('open'));
-}
-</script>
+                c.closest('.open').onpointermove = e => { const r = c.getBoundingClientRect(); mx = Math.max(-1, Math.min(1, (e.clientX - r.left) / r.width * 2 - 1)); my = Math.max(-1, Math.min(1, (e.clientY - r.top) / r.height * 2 - 1)) };
+                c.addEventListener('webglcontextlost', () => { on = false; sync(); $('sheet').classList.remove('live') })
+            })();
+
+            const views = all('main>section');
+            const show = first => {
+                const id = location.hash.slice(1); if (id === 'main') return $('main').querySelector('.on h1').focus();
+                const v = views.find(x => x.id === id) || views[0]; views.forEach(x => x.classList.toggle('on', x === v));
+                all('#nav a').forEach(a => a.hash === '#' + v.id ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+                $('nav').classList.remove('open'); $('menu').setAttribute('aria-expanded', false); scrollTo(0, 0); if (first !== true) v.querySelector('h1').focus({ preventScroll: true })
+            };
+            addEventListener('hashchange', show); show(true);
+            $('menu').onclick = () => $('menu').setAttribute('aria-expanded', $('nav').classList.toggle('open'));
+        }
+    </script>
 </body>
+
 </html>
