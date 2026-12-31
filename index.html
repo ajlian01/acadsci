@@ -46,7 +46,7 @@
 
             <div class="band">
                 <div class="in feat"><a href="#current-issue" aria-label="Open the current issue"><img class="cover"
-                            src="page-cover.jpg"
+                            src="page-cover_3.jpg"
                             alt="Winter 2027 cover, By What Means?: painted neurons glowing against black" width="1100"
                             height="1423"></a>
                     <div>
@@ -127,7 +127,7 @@
 
         <section id="current-issue">
             <div class="band">
-                <div class="in feat"><img class="cover" src="page-cover.jpg" alt="Winter 2027 cover" width="1100"
+                <div class="in feat"><img class="cover" src="page-cover_3.jpg" alt="Winter 2027 cover" width="1100"
                         height="1423">
                     <div>
                         <p class="s">Winter 2027</p>
@@ -148,8 +148,7 @@
             <div class="band">
                 <div class="in">
                     <h1 tabindex="-1">Archive</h1>
-                    <p class="intro">Every edition, free to read as a PDF. Past titles, dates, covers and links are
-                        placeholders for now.</p>
+                    <p class="intro">Past editions, free to read as a PDF.</p>
                     <ul class="shelf" id="shelf"></ul>
                 </div>
             </div>
@@ -205,13 +204,14 @@
             /* ===== EDIT HERE: swap placeholder links, covers, titles and articles ===== */
             const FORM = 'https://example.com/academy-scientific-submission-form';
             const ISSUES = [ // the first issue is the current one
-                { title: 'By What Means?', date: 'Winter 2027', pdf: 'https://example.com/winter-2027.pdf', cover: 'page-cover.jpg' },
-                ...[1, 2, 3, 4, 5].map(i => ({ title: 'Past issue title', date: 'Season and year', pdf: `https://example.com/past-issue-${i}.pdf`, cover: `v${i}.jpg`, plain: true }))];
+                { title: 'By What Means?', date: 'Winter 2027', pdf: 'https://example.com/winter-2027.pdf', cover: 'page-cover_3.jpg' },
+                { title: 'ISSUE 02', date: 'Winter 2023', pdf: 'https://drive.google.com/file/d/1s_HMUqt8r4N_vf6KJy6QCnvNN9pzs89J/view?usp=sharing', cover: 'cover_2.jpg' },
+                { title: 'Issue 001', date: 'null', pdf: 'https://drive.google.com/file/d/1-OA4zpuERqUg5B0q2YXTaE8oxxlWMs3T/view?usp=sharing', cover: 'cover_1.jpg' },
+            ];
             const ARTICLES = [ // section, title, author (blank shows "Author name"), summary (not shown on the page)
-                ['1', 'Can Bananas Make You a Trillionaire? The Antimatter Anomaly', 'Isabella Oh', 'Bananas are rich in potassium, and so they emit a positron about every 75 minutes. An introduction to antimatter, its cost and where it is made.'],
+                ['1', 'Can Bananas Make You a Trillionaire? The Antimatter Anomaly', 'Isabella Oh', ''],
                 ['2', 'Born Counting: The Neuroscience of the Mathematical Brain', 'Lila Shin', ''],
                 ['3', 'Marie Maynard Daly', 'Eliana Matera', ''],
-                ['Behind the Scenes', 'Advancements in biochemistry, chemistry, and cytogenetics', '', 'Includes a profile of biochemist Marie Maynard Daly, her cardiovascular research and her work to open science to others.'],
                 ['Editorial', 'Notes from the Co-Editors-in-Chief', 'Nisha Evangelista and Isabella Oh', '']];
             const TEAM = [
                 ['nisha', 'Nisha Evangelista', 'Co-Editor-in-Chief', '"We’re excited to bring together students with diverse STEM interests, make scientific knowledge more accessible, and grow Academy Scientific’s presence throughout BCA!"'],
